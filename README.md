@@ -6,6 +6,14 @@ I’m a Master of Information Technology student at Monash University. I build P
 
 ## Featured projects
 
+### SupportDesk AI — Multi-organisation Help Desk
+
+*Personal project · Python, FastAPI, PostgreSQL, React, Celery, Redis*
+
+I built and deployed a help desk with organisation-scoped tickets, audit history, and staff-reviewed AI reply drafts with citations. In local failure rehearsals, ticket-resolution jobs survived a Redis outage and a worker crash, and the webhook receiver applied a replayed event only once.
+
+[Live demo](https://supportdesk.phlpneo.com/) · [Source and setup](https://github.com/PHLP-Neo/supportdesk-ai)
+
 ### Cloud-Native YOLO Inference Service
 
 *Individual Monash project · Python, FastAPI, Docker, Kubernetes, Terraform, Ansible, Locust*
